@@ -1,0 +1,14 @@
+{
+  "name": "student/ci-cd-fixed",
+  "description": "Simple PHP math project with GitHub Actions CI/CD demo.",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests.php"
+  },
+  "require": {}
+}
